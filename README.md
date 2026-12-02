@@ -22,10 +22,10 @@ Taking an AI solution from a real problem to a deployed product: understanding t
 | 10 | MLOps, LLMOps, Cloud and Deployment | ⏳ Upcoming |
 
 ## 📂 Main repository
-👉 [120-days-ai-ml-fde](link to your repo): daily logs, notes and one project per phase.
+👉 [120-days-ai-ml-fde]: daily logs, notes and one project per phase.
 
 ## 🧰 Skills
-Python • SQL • Pandas • NumPy • Scikit-learn • Git *(updated as I progress)*
+Python • SQL • Pandas • NumPy • Scikit-learn • Git
 
 ## 📫 Connect
 - LinkedIn: [www.linkedin.com/in/rohithg027]
