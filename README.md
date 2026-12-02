@@ -7,11 +7,6 @@ I'm building my way into AI, in public. For the next 120 days I'm following a st
 ## 🎯 What I'm working toward
 Taking an AI solution from a real problem to a deployed product: understanding the need, building it, and shipping it.
 
-## 📍 Current focus
-- **Phase:** Phase 1, Python core and OOP
-- **Day:** [1] / 120
-- **Currently building:** 
-
 ## 🛠️ Roadmap
 | Phase | Topic | Status |
 |---|---|---|
