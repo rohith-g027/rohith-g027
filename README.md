@@ -5,7 +5,7 @@
 
 I'm a Computer Science & Engineering graduate (2026) from **Dr. T. Thimmaiah Institute of Technology**, focused on taking AI systems from first principles to production—with Forward Deployed Engineering (FDE) skills.
 
-Over **120 days** and **10 phases**, I'm following a structured **37-level AI/ML roadmap** (based on `@aditi_py`'s roadmap)—publishing daily engineering logs, concept notebooks, problem-solving practice, and end-to-end builds.
+Over **120 days** and **10 phases**, I'm following a structured **37-level AI/ML roadmap** —publishing daily engineering logs, concept notebooks, problem-solving practice, and end-to-end builds.
 
 ---
 
